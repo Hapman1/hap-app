@@ -1,0 +1,74 @@
+name: hapmasent
+description: "Hapmasent Investment Enterprise - Investment Tiers App"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Core UI / Icons / Fonts
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  heroicons: ^0.10.0
+
+  # State management
+  flutter_riverpod: ^2.5.1
+
+  # Backend & config
+  supabase_flutter: ^2.8.0
+  flutter_dotenv: ^5.2.1
+
+  # HTTP utilities
+  http: ^1.2.2
+
+  # URL launcher for WhatsApp and email
+  url_launcher: ^6.3.0
+
+  # Navigation
+  go_router: ^14.6.1
+
+  # Simple value equality for models
+  equatable: ^2.0.5
+
+  # Internationalization and formatting
+  intl: ^0.19.0
+
+  # Shared preferences for local storage
+  shared_preferences: ^2.2.2
+
+  # UUID for generating unique codes
+  uuid: ^4.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - .env
+    - assets/images/
+
+# Launcher icon configuration
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/hap2.png"
+  min_sdk_android: 21
+  web:
+    generate: true
+    image_path: "assets/images/hap2.png"
+    background_color: "#22C55E"
+    theme_color: "#22C55E"
+  windows:
+    generate: true
+    image_path: "assets/images/hap2.png"
+    icon_size: 48
